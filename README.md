@@ -14,6 +14,9 @@ The code is organized by topic for easier navigation:
 *   **[`Queue`](src/main/java/am/aua/Queue/README.md)**: Contains implementations of Queue, Deque and Circular Queue.
 *   **[`List`](src/main/java/am/aua/List/README.md)**: Contains implementations of `ArrayList`.
 *   **[`PositionalList`](src/main/java/am/aua/PositionalList/README.md)**: Contains implementations of `PositionalList` (handles/cursors approach).
+*   **[`PriorityQueue`](src/main/java/am/aua/PriorityQueue/README.md)**: Contains implementations of Unsorted, Sorted, and Heap Priority Queues with $O(n)$ bottom-up construction.
+*   **[`Tree`](src/main/java/am/aua/Tree/README.md)**: Contains implementations of General Trees, Linked Binary Trees, AVL Trees, and traversal algorithms.
+*   **[`Map`](src/main/java/am/aua/Map/README.md)**: Contains implementations of Unsorted Table Map, Sorted Table Map, and Self-Balancing AVL Map.
 
 
 *   **`src/main/java/am/aua/homeworks/`**: Each homework package contains its homework question and my solutions.
